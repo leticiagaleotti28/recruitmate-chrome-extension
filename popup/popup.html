@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>RecruitMate</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>RecruitMate</h1>
+
+      <p class="subtitle">
+        Organize suas candidaturas de forma inteligente
+      </p>
+
+      <div class="vaga-info">
+        <p><strong>Vaga atual</strong></p>
+        <p><strong>Título:</strong> <span id="job-title">—</span></p>
+        <p><strong>Empresa:</strong> <span id="company-name">—</span></p>
+      </div>
+
+      <hr />
+
+        <div class="jobs-list">
+            <p><strong>Minhas candidaturas</strong></p>
+            <ul id="jobs"></ul>
+        </div>
+
+      <button id="save-job" class="primary-btn">
+        + Salvar candidatura
+      </button>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

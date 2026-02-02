@@ -1,0 +1,139 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+}
+
+.container {
+  width: 320px;
+  max-height: 500px;
+  padding: 16px;
+  overflow: hidden;
+}
+
+h1 {
+  margin: 0;
+  font-size: 20px;
+  color: #1f2937;
+}
+
+.subtitle {
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 16px;
+}
+
+.vaga-info {
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 16px;
+  font-size: 13px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+.jobs-list {
+  font-size: 13px;
+}
+
+.jobs-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.jobs-list li {
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 8px;
+  margin-bottom: 8px;
+  border-left: 4px solid #2563eb;
+}
+
+.jobs-list small {
+  color: #6b7280;
+}
+
+.primary-btn {
+  font-weight: bold;
+}
+
+.jobs-list li {
+  position: relative;
+}
+
+.jobs-list select {
+  margin-top: 6px;
+  width: 100%;
+  padding: 6px;
+  border-radius: 4px;
+  border: 1px solid #d1d5db;
+  font-size: 12px;
+}
+
+.jobs-list li::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #2563eb;
+}
+
+.jobs-list li[data-status="Aplicado"]::before {
+  background: #2563eb;
+}
+
+.jobs-list li[data-status="Em processo"]::before {
+  background: #f59e0b;
+}
+
+.jobs-list li[data-status="Rejeitado"]::before {
+  background: #ef4444;
+}
+
+.jobs-list li[data-status="Oferta"]::before {
+  background: #22c55e;
+}
+
+.jobs-list {
+  max-height: 220px;
+  overflow-y: auto;
+  margin-top: 8px;
+  padding-right: 4px;
+}
+
+.jobs-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.jobs-list::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 4px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 12px 0;
+}
+
+.vaga-info p {
+  margin: 4px 0;
+}

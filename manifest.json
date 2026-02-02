@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "RecruitMate",
+  "description": "Assistente inteligente para organizar candidaturas de emprego",
+  "version": "1.0.0",
+
+  "action": {
+    "default_popup": "popup/popup.html"
+  },
+
+  "permissions": ["storage", "activeTab", "scripting"],
+
+  "content_scripts": [
+    {
+        "matches": ["https://www.linkedin.com/jobs/*"],
+        "js": ["content/content.js"]
+    }
+    ]
+}
